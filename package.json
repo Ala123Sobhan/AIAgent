@@ -1,0 +1,14 @@
+{
+  "name": "aiaagent-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright automation project for AIAGENT",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0"
+  }
+}
